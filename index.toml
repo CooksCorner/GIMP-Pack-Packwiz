@@ -90,7 +90,7 @@ hash = "453e74f23c3a0b3cd1f982b7bf5b5c3b6d438e6d298f4c264c358d871b843831"
 
 [[files]]
 file = "config/ae2-common.toml"
-hash = "d5bb325da6d3dbaf0015cf02fbd2d708c22fe761232d2b9bb2112e1f187458d2"
+hash = "b4f94d4474d58c1be6ee5dde41926b6b3003d8c15d1e9b5e27408fec7d75fd20"
 
 [[files]]
 file = "config/ae2ct-client.toml"
